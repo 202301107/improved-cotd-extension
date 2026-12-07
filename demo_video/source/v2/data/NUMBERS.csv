@@ -1,0 +1,96 @@
+slide,label,value,source_file,source_column,population_status
+2,All Trojan signals inside SS,10/10,results/headline.md,row 6,project reproduction
+2,Trojans detected in a final cluster,8/10 (paper-equivalent subset),results/table3.md,"derived, see conversation record",project reproduction
+2,Mean SS-COTD FPR (ours),98.29%,results/headline.md,row 9,project reproduction
+2,Mean SS-COTD FPR (paper),98.43%,results/headline.md,row 9,paper GLSVLSI'22
+2,Mean final-cluster FPR (ours),2.03%,results/headline.md,row 11,project reproduction
+2,Mean final-cluster FPR (paper),3.40%,results/headline.md,row 11,paper GLSVLSI'22
+2,SS size reduction by GNJ (ours),14.6x,results/headline.md,row 13,project reproduction
+2,SS size reduction by GNJ (paper),17.7x,results/headline.md,row 13,paper GLSVLSI'22
+2,Per-cluster FPR Top (ours),1.14,results/headline.md,per-cluster table,project reproduction
+2,Per-cluster FPR Top (paper),4.04,results/headline.md,per-cluster table,paper GLSVLSI'22
+2,Per-cluster FPR High (ours),1.99,results/headline.md,per-cluster table,project reproduction
+2,Per-cluster FPR High (paper),4.23,results/headline.md,per-cluster table,paper GLSVLSI'22
+2,Per-cluster FPR Moderate (ours),2.2,results/headline.md,per-cluster table,project reproduction
+2,Per-cluster FPR Moderate (paper),4.32,results/headline.md,per-cluster table,paper GLSVLSI'22
+2,Per-cluster FPR Fair (ours),1.66,results/headline.md,per-cluster table,project reproduction
+2,Per-cluster FPR Fair (paper),2.83,results/headline.md,per-cluster table,paper GLSVLSI'22
+2,Per-cluster FPR Low (ours),3.17,results/headline.md,per-cluster table,project reproduction
+2,Per-cluster FPR Low (paper),1.6,results/headline.md,per-cluster table,paper GLSVLSI'22
+7,"Guided beats random, pilot suite",25/25,results/int19_headline.csv,in-house / guided TAR > random,"in-house, frozen (int8_gate.csv)"
+7,"Guided beats random, full population where either assembled",97/97,results/n100_summary.csv,"ALL row, guided_beats_random","in-house, frozen"
+7,Beats matched-budget full-population baseline,22/25,results/int19_headline.csv,attribution / method beats full-population at matched budget,"in-house, frozen (int14_attribution.csv)"
+7,Attacker's refuge found,0/25,results/int19_headline.csv,adversarial / refuge occupancy,"in-house, frozen (int16_plane.csv)"
+8,Trust-Hub: SS captures trigger,15/16,results/int19_headline.csv,external/Trust-Hub / SS captures trigger (enlarged),"external, frozen (int13_trojans.csv)"
+8,Trust-Hub: Trojan-related signals in SS,645/666,results/int19_headline.csv,external/Trust-Hub / Trojan nets in SS (enlarged),"external, frozen"
+8,TRIT: SS captures trigger,36/36,results/int19_headline.csv,external/TRIT / SS captures the trigger-enable net,"external, frozen (int13c_trit.csv)"
+8,TRIT: declared trigger signals in SS,420/420,results/int19_headline.csv,external/TRIT / generator's declared trigger signals in SS,"external, frozen"
+8,"TRIT: guided beats random, of live",25/28,results/int19_headline.csv,external/TRIT / guided beats random (of live),"external, frozen"
+8,TRIT: zero-random threshold cases,19,results/int19_headline.csv,external/TRIT / zero-random threshold cases,"external, frozen"
+5,SCOAP-SS rate@10 (external: trit_comb+trusthub),41.2%,results/plan16_ws2_significance.csv,"comparison=raw-SS pool vs arm(g)+ranker, budget=10, population in {trit_comb,trusthub}",external only (trit_comb DEV + trusthub DEV; batch3 in-house EXCLUDED)
+5,simulation(g-sim)+ranker rate@10 (external: trit_comb+trusthub),51.5%,results/plan16_ws2_significance.csv,same filter,external only
+5,McNemar exact p (external only),0.0156,computed from plan16_ws2_significance.csv rows (discordant pairs),"a_only/b_only columns, trit_comb+trusthub",external only
+5,n (external only),68,results/plan16_ws2_significance.csv,trit_comb(60)+trusthub(8),external only
+6,"pooled EXTERNAL SEALED rate@10, arm=ss",30.99%,results/plan20_saturation.csv,"arm=ss budget=10, pop in trit2/trit3/trit4","SEALED HELD-OUT (trit2 ID-110, trit3 ID-114, trit4 ID-121)"
+6,"pooled EXTERNAL SEALED rate@10, arm=cop",35.56%,results/plan20_saturation.csv,"arm=cop budget=10, pop in trit2/trit3/trit4","SEALED HELD-OUT (trit2 ID-110, trit3 ID-114, trit4 ID-121)"
+6,"pooled EXTERNAL SEALED rate@10, arm=gsim",35.91%,results/plan20_saturation.csv,"arm=gsim budget=10, pop in trit2/trit3/trit4","SEALED HELD-OUT (trit2 ID-110, trit3 ID-114, trit4 ID-121)"
+6,"pooled EXTERNAL SEALED rate@100, arm=ss",40.14%,results/plan20_saturation.csv,"arm=ss budget=100, pop in trit2/trit3/trit4","SEALED HELD-OUT (trit2 ID-110, trit3 ID-114, trit4 ID-121)"
+6,"pooled EXTERNAL SEALED rate@100, arm=cop",41.90%,results/plan20_saturation.csv,"arm=cop budget=100, pop in trit2/trit3/trit4","SEALED HELD-OUT (trit2 ID-110, trit3 ID-114, trit4 ID-121)"
+6,"pooled EXTERNAL SEALED rate@100, arm=gsim",42.26%,results/plan20_saturation.csv,"arm=gsim budget=100, pop in trit2/trit3/trit4","SEALED HELD-OUT (trit2 ID-110, trit3 ID-114, trit4 ID-121)"
+6,"pooled EXTERNAL SEALED rate@FULL(<=300), arm=ss",41.20%,results/plan20_saturation.csv,"arm=ss budget=FULL, pop in trit2/trit3/trit4",SEALED HELD-OUT
+6,"pooled EXTERNAL SEALED rate@FULL(<=300), arm=cop",42.26%,results/plan20_saturation.csv,"arm=cop budget=FULL, pop in trit2/trit3/trit4",SEALED HELD-OUT
+6,"pooled EXTERNAL SEALED rate@FULL(<=300), arm=gsim",42.26%,results/plan20_saturation.csv,"arm=gsim budget=FULL, pop in trit2/trit3/trit4",SEALED HELD-OUT
+6,"COP+combined_objective rate (DEV, batch3)",0.7193,results/plan16_q1_cop_coverage.csv,population=batch3,DEV
+6,COP front-end mean cost (s),0.0319,results/plan16_ws3_bakeoff.csv,"front_end=COP, mean front_end_seconds",DEV (batch3+trit_comb+trusthub bake-off)
+6,"Trigger-net capture, COP (per-Trojan reconciliation)",100%,results/plan21_per_trojan_reconciliation.csv,see DECISIONS.md ID-124/128 narrative (COP captures 100% trigger-side),"external, 352 Trojans"
+6,"Trigger-net capture, COP (display)",100.0%,HANDOFF.md,"PLAN16 front-end bake-off headline capture comparison, ID-107",project report (REPORT_L)
+6,"Trigger-net capture, SCOAP-SS (display)",83.2%,HANDOFF.md,"PLAN16 front-end bake-off headline capture comparison, ID-107",project report (REPORT_L)
+6,"Trigger-net capture, simulation g-sim (display)",100.0%,HANDOFF.md,"PLAN16 front-end bake-off headline capture comparison, ID-107",project report (REPORT_L)
+11,pooled sealed-external n (trit2+trit3+trit4),284,results/plan20_saturation.csv,"n summed over population in {trit2,trit3,trit4} (100+80+104)",SEALED HELD-OUT pooled
+12,Exposed without test points,162 (46.02%),results/plan21_per_trojan_reconciliation.csv,arm=cop,"external, 352 Trojans"
+12,Additionally exposable with test points,40 (11.36%),results/plan21_per_trojan_reconciliation.csv,arm=cop,"external, 352 Trojans"
+12,Cannot be exposed (hard ceiling),149 (42.33%),results/plan21_per_trojan_reconciliation.csv,arm=cop,"external, 352 Trojans"
+12,Undetermined,1 (0.28%),results/plan21_per_trojan_reconciliation.csv,arm=cop,"external, 352 Trojans"
+12,Total,352,results/plan21_per_trojan_reconciliation.csv,arm=cop,external
+12,Test points recover K=10 (rescued/total rescuable),38/42 (90.5%),results/plan21_dft_curve.csv,"population=pooled, K=10","external, 42 rescuable Trojans"
+10,trit2 n,100,results/plan20_saturation.csv,population=trit2,SEALED HELD-OUT (ID-110)
+10,trit2 SCOAP-SS rate@10,14.00%,results/plan20_saturation.csv,"arm=ss,budget=10",SEALED HELD-OUT (ID-110)
+10,trit2 COP rate@10,17.00%,results/plan20_saturation.csv,"arm=cop,budget=10",SEALED HELD-OUT (ID-110)
+10,trit2 g-sim rate@10,16.00%,results/plan20_saturation.csv,"arm=gsim,budget=10",SEALED HELD-OUT (ID-110)
+10,trit2 random rate@10 (mean of 3 seeds),0.00%,results/plan16_heldout2_trit.csv random_exposed_at column,"mean over 3 random seeds, exposed_at<=10",SEALED HELD-OUT (ID-110)
+10,trit3 n,80,results/plan20_saturation.csv,population=trit3,SEALED HELD-OUT (ID-114)
+10,trit3 SCOAP-SS rate@10,47.50%,results/plan20_saturation.csv,"arm=ss,budget=10",SEALED HELD-OUT (ID-114)
+10,trit3 COP rate@10,51.25%,results/plan20_saturation.csv,"arm=cop,budget=10",SEALED HELD-OUT (ID-114)
+10,trit3 g-sim rate@10,55.00%,results/plan20_saturation.csv,"arm=gsim,budget=10",SEALED HELD-OUT (ID-114)
+10,trit3 random rate@10 (mean of 3 seeds),0.00%,results/plan17_heldout3_trit.csv random_exposed_at column,"mean over 3 random seeds, exposed_at<=10",SEALED HELD-OUT (ID-114)
+10,trit4 n,104,results/plan20_saturation.csv,population=trit4,SEALED HELD-OUT (ID-121)
+10,trit4 SCOAP-SS rate@10,34.62%,results/plan20_saturation.csv,"arm=ss,budget=10",SEALED HELD-OUT (ID-121)
+10,trit4 COP rate@10,41.35%,results/plan20_saturation.csv,"arm=cop,budget=10",SEALED HELD-OUT (ID-121)
+10,trit4 g-sim rate@10,40.38%,results/plan20_saturation.csv,"arm=gsim,budget=10",SEALED HELD-OUT (ID-121)
+10,trit4 random rate@10 (mean of 3 seeds),0.00%,results/plan19_trit4_eval.csv random_exposed_at column,"mean over 3 random seeds, exposed_at<=10",SEALED HELD-OUT (ID-121)
+10,trusthub n,8,results/plan20_saturation.csv,population=trusthub,"DEV (confirmatory, never held-out, ID-99)"
+10,trusthub SCOAP-SS rate@10,50.00%,results/plan20_saturation.csv,"arm=ss,budget=10",DEV
+10,trusthub COP rate@10,50.00%,results/plan20_saturation.csv,"arm=cop,budget=10",DEV
+10,trusthub g-sim rate@10,50.00%,results/plan20_saturation.csv,"arm=gsim,budget=10",DEV
+10,trusthub random rate@10 (mean of 3 seeds),8.33%,results/plan19_trusthub_eval.csv random_exposed_at column,mean over 3 seeds,DEV
+11,pooled sealed-external rate@10 arm=ss,30.99%,results/plan20_saturation.csv,arm=ss budget=10,"SEALED HELD-OUT pooled (trit2+trit3+trit4, n=284)"
+11,pooled sealed-external rate@10 arm=cop,35.56%,results/plan20_saturation.csv,arm=cop budget=10,"SEALED HELD-OUT pooled (trit2+trit3+trit4, n=284)"
+11,pooled sealed-external rate@10 arm=gsim,35.91%,results/plan20_saturation.csv,arm=gsim budget=10,"SEALED HELD-OUT pooled (trit2+trit3+trit4, n=284)"
+11,pooled sealed-external rate@20 arm=ss,36.27%,results/plan20_saturation.csv,arm=ss budget=20,"SEALED HELD-OUT pooled (trit2+trit3+trit4, n=284)"
+11,pooled sealed-external rate@20 arm=cop,39.79%,results/plan20_saturation.csv,arm=cop budget=20,"SEALED HELD-OUT pooled (trit2+trit3+trit4, n=284)"
+11,pooled sealed-external rate@20 arm=gsim,40.49%,results/plan20_saturation.csv,arm=gsim budget=20,"SEALED HELD-OUT pooled (trit2+trit3+trit4, n=284)"
+11,pooled sealed-external rate@50 arm=ss,38.38%,results/plan20_saturation.csv,arm=ss budget=50,"SEALED HELD-OUT pooled (trit2+trit3+trit4, n=284)"
+11,pooled sealed-external rate@50 arm=cop,41.55%,results/plan20_saturation.csv,arm=cop budget=50,"SEALED HELD-OUT pooled (trit2+trit3+trit4, n=284)"
+11,pooled sealed-external rate@50 arm=gsim,42.26%,results/plan20_saturation.csv,arm=gsim budget=50,"SEALED HELD-OUT pooled (trit2+trit3+trit4, n=284)"
+11,pooled sealed-external rate@100 arm=ss,40.14%,results/plan20_saturation.csv,arm=ss budget=100,"SEALED HELD-OUT pooled (trit2+trit3+trit4, n=284)"
+11,pooled sealed-external rate@100 arm=cop,41.90%,results/plan20_saturation.csv,arm=cop budget=100,"SEALED HELD-OUT pooled (trit2+trit3+trit4, n=284)"
+11,pooled sealed-external rate@100 arm=gsim,42.26%,results/plan20_saturation.csv,arm=gsim budget=100,"SEALED HELD-OUT pooled (trit2+trit3+trit4, n=284)"
+11,pooled sealed-external rate@FULL arm=ss,41.20%,results/plan20_saturation.csv,arm=ss budget=200,"SEALED HELD-OUT pooled (trit2+trit3+trit4, n=284)"
+11,pooled sealed-external rate@FULL arm=cop,42.26%,results/plan20_saturation.csv,arm=cop budget=200,"SEALED HELD-OUT pooled (trit2+trit3+trit4, n=284)"
+11,pooled sealed-external rate@FULL arm=gsim,42.26%,results/plan20_saturation.csv,arm=gsim budget=200,"SEALED HELD-OUT pooled (trit2+trit3+trit4, n=284)"
+7,GATE ABL plain arm(g) rate@10,12.0%,results/plan15_ws3_ablation.csv,a_exposed_at<=10,DEV (57 batch3+60 trit_comb+8 trusthub)
+7,GATE ABL ranking-only rate@10,56.8%,results/plan15_ws3_ablation.csv,b_exposed_at<=10,DEV
+7,GATE ABL objective-only rate@10,20.0%,results/plan15_ws3_ablation.csv,c_exposed_at<=10,DEV
+7,GATE ABL both (ranking+objective) rate@10,60.8%,results/plan15_ws3_ablation.csv,d_exposed_at<=10,DEV
+7,GATE ABL n,125,results/plan15_ws3_ablation.csv,row count,DEV
+7,Ranking's share of the combined gain,91.8%,computed from plan15_ws3_ablation.csv,(ranking_only - plain) / (both - plain),DEV

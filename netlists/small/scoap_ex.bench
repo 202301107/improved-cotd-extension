@@ -1,0 +1,11 @@
+# Textbook SCOAP example (Bushnell & Agrawal Fig 6.x style):
+# a 2-input AND feeding a 2-input OR, with a fanout stem.
+INPUT(a)
+INPUT(b)
+INPUT(c)
+OUTPUT(f)
+OUTPUT(g)
+d = AND(a, b)
+e = OR(d, c)
+f = NOT(e)
+g = XOR(d, c)

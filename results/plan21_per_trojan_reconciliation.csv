@@ -1,0 +1,4 @@
+arm,total_trojans,exposed_without_testpoints,exposed_pct,additionally_exposable_with_testpoints,additionally_exposable_pct,cannot_be_exposed_hard_ceiling,cannot_be_exposed_pct,undetermined_recall_or_budget,undetermined_pct,check_sum,check_ok,n_3a_dead,n_3a_obs,n_2a,n_2b,n_recall_limited,n_beyond_tested_budget,n_solver_mismatch,n_payload_masked
+cop,352,162,46.02,40,11.36,149,42.33,1,0.28,352,True,138,30,12,9,1,0,0,2
+gsim,352,162,46.02,40,11.36,149,42.33,1,0.28,352,True,138,30,12,9,1,0,0,2
+ss,352,160,45.45,40,11.36,147,41.76,5,1.42,352,True,136,30,12,9,3,2,0,2

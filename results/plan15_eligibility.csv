@@ -1,0 +1,18 @@
+benchmark,well_formed,combinational_trigger,trigger_assemblable,payload_expressible,eligible,exclusion_reason
+s15850t100,True,False,False,False,False,(a) trigger sits behind Trojan state: trigger_behind_state
+s35932t100,True,True,False,False,False,(b) trigger not assemblable: UNSAT_convention_dependent
+s35932t200,True,True,True,True,True,
+s35932t300,True,True,True,False,False,(c) payload effect not expressible: payload_unreachable_in_source
+s38417t100,True,True,True,True,True,
+s38417t200,True,True,True,True,True,
+s38417t300,True,True,True,False,False,(c) payload effect not expressible: side_channel_ring_oscillator
+s38584t100,True,True,True,True,True,
+s38584t200,True,False,False,False,False,(a) trigger sits behind Trojan state: trigger_behind_state
+s38584t300,False,,,,False,import failure (ID-32): multi-driven net
+rs232t1000,True,True,False,True,False,(b) trigger not assemblable: UNSAT_robust
+rs232t1100,True,True,False,True,False,(b) trigger not assemblable: UNSAT_robust
+rs232t1200,True,True,True,True,True,
+rs232t1300,True,True,True,True,True,
+rs232t1400,True,True,True,True,True,
+rs232t1500,True,True,False,True,False,(b) trigger not assemblable: UNSAT_robust
+rs232t1600,True,True,True,True,True,

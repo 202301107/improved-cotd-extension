@@ -1,0 +1,8 @@
+# Small sequential circuit: 2 flops in a shift chain feeding an XOR.
+INPUT(x)
+INPUT(y)
+OUTPUT(z)
+q1 = DFF(n1)
+q2 = DFF(q1)
+n1 = AND(x, y)
+z = XOR(q2, x)

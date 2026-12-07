@@ -1,0 +1,19 @@
+# Check text files out with LF on every platform.
+#
+# This repository pins deliverables by SHA-256 (tests/test_plan7_freeze.py
+# asserts REPORT_A..F are byte-identical, heldout/INPUT_HASHES.txt seals the
+# held-out netlists).  Under Git's default core.autocrlf=true on Windows those
+# hashes cannot match: the blobs are stored with LF but checked out with CRLF,
+# so every frozen report fails its own freeze test for a reason that has
+# nothing to do with its content.  Forcing eol=lf makes the freeze checkable
+# on the platform the work is now being continued on.
+* text=auto eol=lf
+
+# Binary payloads -- never touch these.
+*.pdf   binary
+*.zip   binary
+*.pkl   binary
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.gif   binary

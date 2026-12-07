@@ -1,0 +1,90 @@
+{
+ "name": "illustrative_C3_Tj59Comb",
+ "circuit": "illustrative",
+ "kind": "Comb",
+ "n_trigger": 3,
+ "trigger_nets": [
+  103,
+  34,
+  104
+ ],
+ "trigger_names": [
+  "r3_c15",
+  "r1_c16",
+  "r3_c16"
+ ],
+ "rare_values": [
+  1,
+  1,
+  1
+ ],
+ "p_rare": [
+  7.748603820800781e-06,
+  3.6954879760742188e-06,
+  3.5762786865234375e-06
+ ],
+ "cone_net": 128,
+ "trigger_net": 128,
+ "victim_net": 59,
+ "victim_name": "r2_c6",
+ "orig_net": 129,
+ "gates": [
+  64,
+  65,
+  66
+ ],
+ "ht_nets": [
+  59,
+  127,
+  128
+ ],
+ "ht_signals": [
+  [
+   "net",
+   127
+  ],
+  [
+   "pin",
+   64,
+   0
+  ],
+  [
+   "pin",
+   64,
+   1
+  ],
+  [
+   "net",
+   128
+  ],
+  [
+   "pin",
+   65,
+   0
+  ],
+  [
+   "pin",
+   65,
+   1
+  ],
+  [
+   "net",
+   59
+  ],
+  [
+   "pin",
+   66,
+   0
+  ],
+  [
+   "pin",
+   66,
+   1
+  ]
+ ],
+ "cone_prob": 1.0240628332304454e-16,
+ "counter_power": 1,
+ "activation_prob": 1.0240628332304454e-16,
+ "n0": 0,
+ "n1": 0
+}

@@ -1,0 +1,63 @@
+[Scene 1 | 8.4s]
+This video follows one circuit through our pipeline, from a netlist with a hidden Trojan to a test vector that exposes it.
+
+[Scene 2 | 11.2s]
+Here is our circuit: sixty-four gates. Three long chains of AND gates, and a block of ordinary logic. Nothing looks unusual yet.
+
+[Scene 3 | 10.4s]
+Each AND gate needs one more input to be one, so the probability of a one halves at every stage. Deep in a chain, signals are very rare.
+
+[Scene 4 | 12.2s]
+Now the attacker's addition, in orange. A trigger watches three rare signals. A payload gate, an XOR, sits on one wire of chain C.
+
+[Scene 5 | 12.3s]
+Normally the trigger stays at zero and the payload does nothing. It fires only when thirty-six specific input bits are all one at the same time: about one in sixty-eight billion.
+
+[Scene 6 | 10.1s]
+We applied twenty random test vectors in simulation. None of them fired the trigger. Random testing will almost never find it.
+
+[Scene 7 | 12.9s]
+From here on, the pipeline sees only the netlist, with no hint of where the Trojan hides. Its job: find an input vector that fires it and shows the damage at an output.
+
+[Scene 8 | 14.8s]
+Our pipeline has five stages. Analyze every signal. Shortlist the rare ones. Rank the shortlist. Ask a solver for a vector. And confirm it by simulation.
+
+[Scene 9 | 14.7s]
+Stage one: analysis. Starting from the inputs, each one with probability one half, we propagate probabilities gate by gate in a single pass. Rare signals light up deep in the chains.
+
+[Scene 10 | 12.0s]
+We also compute SCOAP controllability, a measure of how much effort it takes to set each signal. It grows along the chain too. We will need it in stage three.
+
+[Scene 11 | 10.4s]
+Stage two: shortlist. Most signals are ordinary. We keep only the rarest ones, forty-nine of a hundred thirty.
+
+[Scene 12 | 12.4s]
+Here is the shortlist on the circuit. The rare signals sit deep in the chains and around the trigger. The tool still does not know which of them, if any, is part of a Trojan.
+
+[Scene 13 | 13.4s]
+Stage three: ranking. Deeper signals are naturally harder to set, so raw difficulty can mislead. We compare each signal only with typical signals at the same depth.
+
+[Scene 14 | 11.5s]
+The gap above the typical value is the score F two. A Trojan signal can stand out by hundreds of points, while ordinary signals stay close to the typical line.
+
+[Scene 15 | 14.5s]
+Candidates are merge gates, where a rare signal joins another wire. We rank them by how much more unusual the trigger side is. Rank one is our payload gate: one hundred four against fourteen.
+
+[Scene 16 | 11.7s]
+Stage four asks a solver one question about the top candidate: is there an input vector that forces the trigger side to its rare value, and makes a change visible at an output?
+
+[Scene 17 | 14.7s]
+The solver answers with a concrete vector. Every input of chains A and B is one, which fires the trigger. The last ten inputs of chain C are one, so a flipped wire can travel on to the output.
+
+[Scene 18 | 11.2s]
+Stage five never trusts the solver alone. We simulate the vector on the circuit. All three trigger signals are one, so the trigger fires.
+
+[Scene 19 | 14.6s]
+The payload flips wire V from zero to one, and the change travels down chain C to an output. A clean copy outputs zero here; the infected circuit outputs one. The Trojan is exposed.
+
+[Scene 20 | 11.6s]
+Pulling back. The guided pipeline exposed the Trojan with a single query. Twenty random vectors found nothing, exactly as the math predicts.
+
+[Scene 21 | 10.1s]
+On sealed third-party benchmarks, the pipeline exposes a large share of Trojans within ten vectors, where random testing finds almost none.
+
